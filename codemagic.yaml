@@ -2,7 +2,7 @@ workflows:
   android-release:
     scripts:
       - cd flutter_app
-      - flutter build apk --release
+      - flutter build apk --releasese
    artifacts:
       - build/app/outputs/flutter-apk/app-release.apk
       
