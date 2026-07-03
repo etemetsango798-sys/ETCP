@@ -1,0 +1,4 @@
+workflows:
+  android-release:
+    scripts:
+      - cd flutter_app
